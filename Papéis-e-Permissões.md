@@ -8,7 +8,7 @@ Nível de acesso atribuído a qualquer conta que faça login com sucesso utiliza
 ### 2. Gestor
 Atribuído a coordenadores, técnicos ou docentes responsáveis por um ou mais espaços.
 - Permissões: CRUD sobre recursos, aprovar ou rejeitar solicitações e realizar bloqueios de horários de reserva. Possui autoridade apenas sobre os espaços aos quais foi atribuído.
-- Restrições: 
+- Restrições: Não pode criar novos espaços nem atribuir cargos a outros usuários.
 
 ### 3. Administrador
 Nível máximo de acesso ao sistema, voltado à equipe de TI ou administração central do centro acadêmico.
