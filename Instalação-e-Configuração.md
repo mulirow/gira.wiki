@@ -1,6 +1,6 @@
 Essa página descreve o processo de configuração do ambiente de desenvolvimento local para o projeto.
 
-### Pré-requisitos
+## Pré-requisitos
 - Node.js
 - npm
 - Git
